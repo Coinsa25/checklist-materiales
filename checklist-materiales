@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CHECK LIST JAULA</title>
+
+<style>
+body { font-family: Arial; background:#f4f6f9; padding:20px; }
+h1 { text-align:center; }
+
+.resumen {
+    display:flex; gap:20px; margin-bottom:20px;
+}
+.card {
+    background:white; padding:15px; border-radius:8px;
+    flex:1; text-align:center;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+table { width:100%; border-collapse:collapse; background:white; }
+th, td { border:1px solid #ccc; padding:8px; }
+th { background:#2c3e50; color:white; }
+
+.categoria { background:#dfe6e9; font-weight:bold; }
+.completo { color:green; font-weight:bold; }
+.pendiente { color:red; font-weight:bold; }
+</style>
+</head>
+
+<body>
+
+<h1>CHECK LIST JAULA</h1>
+
+<div class="resumen">
+    <div class="card">
+        <h3>REALIZADO</h3>
+        <p id="realizado">0%</p>
+    </div>
+    <div class="card">
+        <h3>FALTANTE</h3>
+        <p id="faltante">0%</p>
+    </div>
+</div>
+
+<table id="tabla">
+<thead>
+<tr>
+<th>CONCEPTO</th>
+<th>CANTIDAD</th>
+<th>CHECK</th>
+<th>ESTADO</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="categoria"><td colspan="4">TORNILLERÍA</td></tr>
+
+<tr><td>VARILLAS ROSCADAS 3/8</td><td>6</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>TAQUETE TIPO Z 5/8 P/VARILLA 3/8</td><td>16</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>AISLANTE AMANZANA 3/8</td><td>14</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>PERNOS 3/8 X 4 C/CORRIDA GALV.</td><td>250</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>PIJA DE 8X1 1/4 C/ABIERTA</td><td>1000</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>PIJA DE 8X2 C/ABIERTA</td><td>300</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>PIJA DE 8X3 C/ABIERTA</td><td>500</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>PIJA PUNTA DE BROCA 1/2</td><td>50</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>RONDANA PLANA GALV. 3/8</td><td>280</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>TAPCON 2 1/4</td><td>120</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>TUERCA HEXAGONAL 3/8 GALV.</td><td>50</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>TUERCA TIPO T 3/8 GALV.</td><td>250</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>TORNILLO DE ACERO INOX PARA FILTER BOX</td><td>50</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>TUERCAS DE ACERO INOX PARA FILTER BOX</td><td>50</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>RONDANA DE PRESION ACERO INOX FILTER BOX</td><td>50</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>MACHUELO M10X1.5 MTS</td><td>0</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>BROCA PARA METAL 11/32"</td><td>0</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+
+<tr class="categoria"><td colspan="4">INSUMOS</td></tr>
+
+<tr><td>CINTA GRIS TIPO DUCK TAPE</td><td>1</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>GUANTES DE TRABAJO</td><td>2</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>BROCAS SDS PARA CONCRETO 5/32"</td><td>2</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>ESCALERA DE 7 PELDAÑOS</td><td>2</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>PASA CABLES 2 1/2"</td><td>1</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>THINNER</td><td>1</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>ESTOPA</td><td>1</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+
+<tr class="categoria"><td colspan="4">BLINDAJE MAGNETICO</td></tr>
+
+<tr><td>TAQUETE DE EXPANSION 3/8</td><td>50</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>VARILLAS ROSCADAS 3/8</td><td>2</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>TUERCAS 3/8</td><td>150</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+<tr><td>RONDANA PLANA 3/8</td><td>150</td><td><input type="checkbox" checked></td><td class="estado"></td></tr>
+
+<tr class="categoria"><td colspan="4">ELECTRICO</td></tr>
+
+<tr><td>LAMPARA 60X60</td><td>6</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>CABLE USO RUDO</td><td>35</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+<tr><td>CABLE THW NEGRO</td><td>100</td><td><input type="checkbox"></td><td class="estado"></td></tr>
+
+</tbody>
+</table>
+
+<script>
+function actualizar() {
+    let checks = document.querySelectorAll("tbody input");
+    let estados = document.querySelectorAll(".estado");
+
+    let total = checks.length;
+    let completos = 0;
+
+    checks.forEach((check, i) => {
+        if (check.checked) {
+            estados[i].innerText = "COMPLETO";
+            estados[i].className = "estado completo";
+            completos++;
+        } else {
+            estados[i].innerText = "PENDIENTE";
+            estados[i].className = "estado pendiente";
+        }
+    });
+
+    let porcentaje = ((completos / total) * 100).toFixed(0);
+
+    document.getElementById("realizado").innerText = porcentaje + "%";
+    document.getElementById("faltante").innerText = (100 - porcentaje) + "%";
+}
+
+document.querySelectorAll("input").forEach(input => {
+    input.addEventListener("change", actualizar);
+});
+
+actualizar();
+</script>
+<script>
+const checks = document.querySelectorAll("tbody input");
+
+function actualizar() {
+    let estados = document.querySelectorAll(".estado");
+    let total = checks.length;
+    let completos = 0;
+
+    checks.forEach((check, i) => {
+        if (check.checked) {
+            estados[i].innerText = "COMPLETO";
+            estados[i].className = "estado completo";
+            completos++;
+        } else {
+            estados[i].innerText = "PENDIENTE";
+            estados[i].className = "estado pendiente";
+        }
+
+        // GUARDAR ESTADO
+        localStorage.setItem("check_" + i, check.checked);
+    });
+
+    let porcentaje = ((completos / total) * 100).toFixed(0);
+
+    document.getElementById("realizado").innerText = porcentaje + "%";
+    document.getElementById("faltante").innerText = (100 - porcentaje) + "%";
+}
+
+// CARGAR ESTADO GUARDADO
+function cargar() {
+    checks.forEach((check, i) => {
+        let valor = localStorage.getItem("check_" + i);
+        if (valor === "true") {
+            check.checked = true;
+        }
+    });
+}
+
+checks.forEach(input => {
+    input.addEventListener("change", actualizar);
+});
+
+// INICIAR
+cargar();
+actualizar();
+</script>
+
+</body>
+</html>
